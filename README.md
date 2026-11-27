@@ -1,4 +1,4 @@
-# Harmonia Instrumentos: Loja de Instrumentos Musicais
+# Clef Supply: Loja de Instrumentos Musicais
 
 Projeto Final de Desenvolvimento Web. Usa **HTML, CSS, JavaScript e Bootstrap** no front-end, **Node.js + Express** no back-end e **MySQL** como banco de dados.
 

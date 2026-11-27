@@ -47,6 +47,10 @@ h1 { font-weight: 700; letter-spacing: -0.01em; }
 
 .painel { background: #fff; border: 1px solid #dfe4e1; border-radius: .5rem; padding: 1.25rem; }
 .instrumento { background: #fff; border: 1px solid #dfe4e1; border-left: 4px solid var(--latao); border-radius: .375rem; }
+.categoria-miniatura { width: 3.5rem; height: 3.5rem; object-fit: cover; border-radius: .375rem; background: var(--fundo); }
+.categoria-item { min-height: 4.75rem; }
+.categoria-destaque { display: flex; align-items: center; gap: 1rem; }
+.categoria-destaque-imagem { width: 8rem; height: 6rem; object-fit: contain; padding: .5rem; border-radius: .5rem; background: var(--fundo); }
 .preco { font-family: "Bitter", Georgia, serif; font-size: 1.35rem; font-weight: 700; color: var(--verde); }
 .numero-grande { font-family: "Bitter", Georgia, serif; font-size: 2.5rem; font-weight: 700; color: var(--verde); line-height: 1; }
 

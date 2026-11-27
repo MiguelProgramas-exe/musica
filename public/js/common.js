@@ -68,7 +68,7 @@ async function iniciarPagina(paginaAtiva) {
   document.getElementById('navbar').innerHTML = `
     <nav class="navbar navbar-expand-lg navbar-dark navbar-loja">
       <div class="container">
-        <a class="navbar-brand" href="/">Harmonia Instrumentos</a>
+        <a class="navbar-brand" href="/">Clef Supply</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu">
           <span class="navbar-toggler-icon"></span>
         </button>
