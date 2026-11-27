@@ -1,0 +1,57 @@
+/* Paleta inspirada no forro de veludo verde dos estojos e no latão dos instrumentos de sopro */
+:root {
+  --verde: #1f3d36;
+  --verde-claro: #2e5a4f;
+  --latao: #b8893b;
+  --latao-escuro: #8f6826;
+  --fundo: #f3f5f3;
+  --tinta: #1d2321;
+  --suave: #66706c;
+  --bs-body-font-family: "Work Sans", system-ui, sans-serif;
+  --bs-body-color: var(--tinta);
+  --bs-body-bg: var(--fundo);
+  --bs-primary: var(--verde);
+  --bs-primary-rgb: 31, 61, 54;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand { font-family: "Bitter", Georgia, serif; }
+h1 { font-weight: 700; letter-spacing: -0.01em; }
+
+.btn-primary {
+  --bs-btn-bg: var(--verde); --bs-btn-border-color: var(--verde);
+  --bs-btn-hover-bg: var(--verde-claro); --bs-btn-hover-border-color: var(--verde-claro);
+  --bs-btn-active-bg: var(--verde-claro);
+}
+.btn-latao {
+  --bs-btn-color: #fff; --bs-btn-bg: var(--latao); --bs-btn-border-color: var(--latao);
+  --bs-btn-hover-color: #fff; --bs-btn-hover-bg: var(--latao-escuro); --bs-btn-hover-border-color: var(--latao-escuro);
+}
+
+.navbar-loja { background: var(--verde); border-bottom: 4px solid var(--latao); }
+.navbar-loja .navbar-brand { color: #fff; }
+.navbar-loja .nav-link { color: rgba(255,255,255,.75); }
+.navbar-loja .nav-link:hover, .navbar-loja .nav-link.active { color: #fff; }
+.navbar-loja .nav-link.active { box-shadow: inset 0 -3px 0 var(--latao); }
+
+/* Cabeçalho das páginas: pauta musical (5 linhas) como fundo */
+.cabecalho {
+  padding: 2rem 0 1.5rem;
+  margin-bottom: 1.5rem;
+  background-image: repeating-linear-gradient(to bottom,
+    transparent 0, transparent 11px, rgba(31,61,54,.12) 11px, rgba(31,61,54,.12) 12px);
+  background-size: 100% 60px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+}
+.cabecalho p { color: var(--suave); max-width: 60ch; }
+
+.painel { background: #fff; border: 1px solid #dfe4e1; border-radius: .5rem; padding: 1.25rem; }
+.instrumento { background: #fff; border: 1px solid #dfe4e1; border-left: 4px solid var(--latao); border-radius: .375rem; }
+.preco { font-family: "Bitter", Georgia, serif; font-size: 1.35rem; font-weight: 700; color: var(--verde); }
+.numero-grande { font-family: "Bitter", Georgia, serif; font-size: 2.5rem; font-weight: 700; color: var(--verde); line-height: 1; }
+
+.login-fundo { min-height: 100vh; display: grid; place-items: center; background: var(--verde); }
+.login-caixa { width: 100%; max-width: 400px; background: #fff; border-radius: .75rem; padding: 2rem; border-top: 6px solid var(--latao); }
+
+.table thead th { font-weight: 600; color: var(--suave); }
+:focus-visible { outline: 3px solid var(--latao) !important; outline-offset: 2px; }

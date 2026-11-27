@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedidos | Harmonia Instrumentos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="navbar"></div>
+  <main class="container pb-5">
+    <div id="mensagens" class="mt-3"></div>
+    <section class="cabecalho">
+      <h1 id="tituloPedidos">Pedidos</h1>
+      <p id="textoPedidos">Clique em um pedido para ver os itens.</p>
+    </section>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="painel table-responsive">
+          <table class="table align-middle mb-0">
+            <thead><tr><th>Nº</th><th>Data</th><th class="so-admin d-none">Cliente</th><th class="text-end">Itens</th><th class="text-end">Total</th><th></th></tr></thead>
+            <tbody id="tabelaPedidos"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="painel" id="detalhePedido"><p class="text-secondary mb-0">Nenhum pedido selecionado.</p></div>
+      </div>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pedidos.js"></script>
+</body>
+</html>
